@@ -1,0 +1,6 @@
+WanderWallet/NS6
+├── app.py              # The Server (Python/Flask)
+├── templates/
+│   └── index.html      # The Client (HTML/JS/Charts)
+└─style.css 
+      # Design/Layout
